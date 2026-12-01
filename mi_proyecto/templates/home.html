@@ -44,6 +44,9 @@
         {% block main %}
             <img id="jeff" src="{% static 'images/1.png' %}" alt="Imagen graciosa">
 
+            <div class="contador">
+            Veces que has visitado la pagina {{request.session.visitas|default:"0"}}
+        </div>
         <main class="grid">
             <a class="btn" href="{% url "enraya:homepage" %}" target="_self">3 en raya</a>
             <a class="btn" href="{% url "carrusel:homepage" %}">Carrusel App (En proceso)</a>
@@ -60,6 +63,7 @@
 
         </main>
         {% endblock main %}
+        
         <footer>
             &copy; 2026 — La mejor web (Para Bizum, contactar al creador)
             <a href="{% url "form" %}">Alguna sugerencia? Rellena este formulario</a>

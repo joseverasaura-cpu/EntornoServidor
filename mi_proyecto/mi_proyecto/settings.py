@@ -134,3 +134,7 @@ MAILERS = {
         'BACKEND': 'django.core.mail.backends.console.EmailBackend',
     },
 }
+
+SESSION_COOKIE_AGE = 3600 # Tiempo de vida de la cookie de sesión en segundos (1 hora)
+SESSION_EXPIRE_AT_BROWSER_CLOSE = True # La sesión expira al cerrar el navegador
+SESSION_SAVE_EVERY_REQUEST = True # La sesión se guarda en cada petición, aunque no se haya modificado
